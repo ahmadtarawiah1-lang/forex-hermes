@@ -2449,3 +2449,9 @@ timestamp,symbol,action,price,quantity,reason,mode,outcome,pnl
 2026-12-08T11:19:59.999Z,BTC-USD,SKIP,47835.14,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47835.14 closed as a LOSS 0.0h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
 2026-12-08T14:14:59.999Z,BTC-USD,SKIP,47601.17,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47601.17 closed as a LOSS 0.0h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
 2026-12-08T17:29:59.999Z,BTC-USD,SKIP,46835.98,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47601.17 closed as a LOSS 3.3h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
+2026-12-08T22:49:59.999Z,BTC-USD,BUY,47517.09,0.216806,Fast MA(9)=47446.91 crossed above Slow MA(21)=47438.93 on this candle (fresh bullish crossover). Exit: bearish crossover exit signal at 47267.69.,raw,LOSS,-54.07
+2026-12-09T00:49:59.999Z,BTC-USD,BUY,47481.29,0.215830,Fast MA(9)=47409.36 crossed above Slow MA(21)=47393.16 on this candle (fresh bullish crossover). Exit: timeout after 20 candles at 47257.03.,raw,LOSS,-48.40
+2026-12-09T04:04:59.999Z,BTC-USD,BUY,47359.79,0.215362,Fast MA(9)=47131.56 crossed above Slow MA(21)=47112.50 on this candle (fresh bullish crossover). Exit: timeout after 20 candles at 47609.93.,raw,WIN,53.87
+2026-12-08T22:49:59.999Z,BTC-USD,SKIP,47517.09,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47517.09 closed as a LOSS 0.0h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
+2026-12-09T00:49:59.999Z,BTC-USD,SKIP,47481.29,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47481.29 closed as a LOSS 0.0h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
+2026-12-09T04:04:59.999Z,BTC-USD,SKIP,47359.79,0.000000,Blocked by memory: a real BUY on BTC-USD at price 47481.29 closed as a LOSS 3.3h ago (within the 72h cooldown). SKIP.,memory,NONE,0.00
