@@ -798,3 +798,4 @@ or the memory-enabled path actually observes a losing setup.
 - [2026-12-16T13:56:28.287Z] BTC-USD BUY crossover entered at 44509.95 on 2026-12-16T07:59:59.999Z closed as a LOSS (bearish crossover exit signal at 44108.31, pnl $-88.82). Treat repeats of this setup with caution.
 - [2026-12-16T13:56:28.287Z] BTC-USD BUY crossover entered at 43965.39 on 2026-12-16T11:29:59.999Z closed as another LOSS (timeout after 20 candles at 43950.97, pnl $-3.20).
 - [2026-12-16T22:03:15.406Z] BTC-USD BUY crossover entered at 42930.18 on 2026-12-16T17:14:59.999Z closed as a LOSS (bearish crossover exit signal at 42591.65, pnl $-76.52). Treat repeats of this setup with caution.
+- [2026-12-17T02:59:03.123Z] Reflection v82: Win rate over the last 20 closed trades was 30.0%, below the 55.0% goal. Extending the memory cooldown from 72h to 72h so a loss is avoided for longer before repeating.
