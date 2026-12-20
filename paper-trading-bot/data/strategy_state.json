@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-19T13:49:21.025Z",
+  "version": 85,
+  "updatedAt": "2026-12-20T16:46:36.060Z",
   "strategy": {
     "symbol": "BTC-USD",
     "interval": "5m",
@@ -18,5 +18,5 @@
   "memory": {
     "cooldownHours": 72
   },
-  "lastReflectedTradeCount": 1301
+  "lastReflectedTradeCount": 1311
 }
